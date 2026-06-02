@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "game": "TFT",
+  "mode": "override",
+  "patch": "current",
+  "updatedAt": "2026-06-02",
+  "units": {
+    "Pantheon": {
+      "role": "tank",
+      "subrole": "frontline",
+      "itemProfile": "defensive",
+      "priority": 8
+    },
+    "Gragas": {
+      "role": "tank",
+      "subrole": "frontline",
+      "itemProfile": "defensive",
+      "priority": 7
+    },
+    "Nasus": {
+      "role": "tank",
+      "subrole": "frontline",
+      "itemProfile": "defensive",
+      "priority": 7
+    },
+    "Zac": {
+      "role": "tank",
+      "subrole": "frontline",
+      "itemProfile": "defensive",
+      "priority": 8
+    },
+    "Blitzcrank": {
+      "role": "tank",
+      "subrole": "frontline",
+      "itemProfile": "defensive",
+      "priority": 7
+    },
+    "Kai'Sa": {
+      "role": "carry",
+      "subrole": "ap-damage",
+      "itemProfile": "ap-as",
+      "priority": 9
+    },
+    "Miss Fortune": {
+      "role": "carry",
+      "subrole": "ad-damage",
+      "itemProfile": "ad-crit",
+      "priority": 9
+    },
+    "Twisted Fate": {
+      "role": "carry",
+      "subrole": "ap-damage",
+      "itemProfile": "ap-mana",
+      "priority": 8
+    },
+    "Mordekaiser": {
+      "role": "bruiser",
+      "subrole": "frontline-damage",
+      "itemProfile": "bruiser",
+      "priority": 8
+    },
+    "LeBlanc": {
+      "role": "carry",
+      "subrole": "ap-damage",
+      "itemProfile": "ap-mana",
+      "priority": 8
+    }
+  },
+  "traits": {
+    "Bastion": {
+      "role": "frontline",
+      "weight": 8
+    },
+    "Bruiser": {
+      "role": "frontline",
+      "weight": 8
+    },
+    "Vanguard": {
+      "role": "frontline",
+      "weight": 8
+    },
+    "Guardian": {
+      "role": "frontline",
+      "weight": 8
+    },
+    "Sniper": {
+      "role": "damage",
+      "weight": 8
+    },
+    "Sorcerer": {
+      "role": "ap-damage",
+      "weight": 8
+    },
+    "Duelist": {
+      "role": "ad-damage",
+      "weight": 7
+    },
+    "Marksman": {
+      "role": "ad-damage",
+      "weight": 8
+    }
+  },
+  "items": {
+    "Warmog's Armor": {
+      "role": "tank",
+      "tags": ["hp", "frontline"]
+    },
+    "Gargoyle Stoneplate": {
+      "role": "tank",
+      "tags": ["resist", "frontline"]
+    },
+    "Dragon's Claw": {
+      "role": "tank",
+      "tags": ["magic-resist", "frontline"]
+    },
+    "Bramble Vest": {
+      "role": "tank",
+      "tags": ["armor", "frontline"]
+    },
+    "Redemption": {
+      "role": "tank",
+      "tags": ["heal", "frontline", "support"]
+    },
+    "Infinity Edge": {
+      "role": "ad-carry",
+      "tags": ["crit", "damage"]
+    },
+    "Last Whisper": {
+      "role": "ad-carry",
+      "tags": ["armor-shred", "damage"]
+    },
+    "Guinsoo's Rageblade": {
+      "role": "carry",
+      "tags": ["attack-speed", "scaling"]
+    },
+    "Jeweled Gauntlet": {
+      "role": "ap-carry",
+      "tags": ["crit", "ap", "damage"]
+    },
+    "Rabadon's Deathcap": {
+      "role": "ap-carry",
+      "tags": ["ap", "damage"]
+    },
+    "Blue Buff": {
+      "role": "ap-carry",
+      "tags": ["mana", "cast"]
+    },
+    "Spear of Shojin": {
+      "role": "carry",
+      "tags": ["mana", "cast"]
+    }
+  },
+  "aliases": {
+    "Kaisa": "Kai'Sa",
+    "MissFortune": "Miss Fortune",
+    "TwistedFate": "Twisted Fate",
+    "Chogath": "Cho'Gath",
+    "RekSai": "Rek'Sai",
+    "Belveth": "Bel'Veth",
+    "TahmKench": "Tahm Kench",
+    "AurelionSol": "Aurelion Sol",
+    "MasterYi": "Master Yi",
+    "MonkeyKing": "Wukong",
+    "Leblanc": "LeBlanc"
+  }
+}
